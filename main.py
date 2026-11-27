@@ -4,10 +4,8 @@ import string
 from pathlib import Path
 
 class Bank:
-
     database='data.json'
     data=[]
-
     try:
         if Path(database).exists:
             with open(database) as fs:
@@ -109,7 +107,6 @@ class Bank:
             print("Sorry no data found")
         else:
                 print("You cannot change your account number, age and balance. \n")
-
                 print("Fill the details for change and leave empty if no change\n")
 
                 new_name = input("Please tell your name or press Enter for skip:- ")
@@ -145,12 +142,6 @@ class Bank:
 
             else:
                 print("Your account has not been deleted")
-                
-            
-        
-    
-
-
 
 user=Bank()
 
